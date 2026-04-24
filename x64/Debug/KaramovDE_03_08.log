@@ -1,0 +1,3 @@
+﻿  KaramovDE_03_08.cpp
+C:\Users\st310-03\Desktop\KaramovDE_03_08\KaramovDE_03_08.cpp(27,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  KaramovDE_03_08.vcxproj -> C:\Users\st310-03\Desktop\KaramovDE_03_08\x64\Debug\KaramovDE_03_08.exe
